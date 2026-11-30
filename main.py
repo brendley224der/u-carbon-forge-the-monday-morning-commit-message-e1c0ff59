@@ -11,9 +11,9 @@ line on every run.
 import os
 
 LINE = (
-    "fix: production broke Monday morning because Friday's deploy "
-    "survived the weekend on a TODO, a prayer, and one container "
-    "nobody dared restart"
+    "fix: production broke Monday morning when Friday's deploy, held "
+    "together all weekend by a TODO, a prayer, and one unrestarted "
+    "container, finally met a user"
 )
 
 OUTPUT_PATH = "/output/entry.txt"
